@@ -1,0 +1,340 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Bufete Gómez & Asociados</title>
+
+  <!-- Bootstrap CSS -->
+  <link href="bootstrap-5.2.3-dist/bootstrap-5.2.3-dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <!-- Font Awesome -->
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+
+  <!-- Estilos propios -->
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body data-bs-spy="scroll" data-bs-target="#mainNav" data-bs-offset="80" tabindex="0">
+
+  <header class="bg-white shadow-sm">
+    <nav id="mainNav" class="navbar navbar-expand-lg container navbar-light">
+      <a class="navbar-brand" href="#">Bufete Gómez & Asociados</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navMenu">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="#servicios">Servicios</a></li>
+          <li class="nav-item"><a class="nav-link" href="#quienes">Quiénes somos</a></li>
+          <li class="nav-item"><a class="nav-link" href="#equipo">Equipo</a></li>
+          <li class="nav-item"><a class="nav-link" href="#testimonios">Testimonios</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contacto">Contáctanos</a></li>
+        </ul>
+      </div>
+    </nav>
+  </header>
+
+  <main class="bg-dark text-white">
+    <!-- Home / Hero -->
+    <section id="home" class="hero py-5">
+      <div class="container">
+        <div class="row align-items-center">
+          <div class="col-md-7">
+            <h1 class="display-3 fw-bold text-info" style="color: #00cfff !important;">Defensa profesional, resultados reales</h1>
+            <p class="lead text-white-50">Asesoría legal especializada en derecho civil, laboral, penal y familiar. Atendemos con confidencialidad y experiencia.</p>
+            <a href="#contacto" class="btn btn-primary me-2">Solicitar consulta</a>
+            <a href="#servicios" class="btn btn-outline-light">Ver servicios</a>
+          </div>
+          <div class="col-md-5 text-center">
+            <img src="img/lawyer4.jpg" alt="Bufete" class="img-fluid rounded shadow-sm mt-3">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Servicios -->
+    <section id="servicios" class="py-5 services bg-black text-white">
+      <div class="container">
+        <h2 class="text-info">Servicios</h2>
+        <p class="text-white-50">Ofrecemos una gama completa de servicios legales adaptados a sus necesidades.</p>
+
+        <div class="row g-4 mt-3">
+          <div class="col-sm-6 col-md-4">
+            <div class="card p-3 h-100 bg-dark text-white border-info">
+              <div class="card-body">
+                <h5 class="card-title"><i class="fa-solid fa-scale-balanced me-2 text-info"></i> Derecho Civil</h5>
+                <p class="card-text">Contratos, reclamaciones, arrendamientos y defensa en procesos civiles.</p>
+              </div>
+            </div>
+          </div>
+          <div class="col-sm-6 col-md-4">
+            <div class="card p-3 h-100 bg-dark text-white border-info">
+              <div class="card-body">
+                <h5 class="card-title"><i class="fa-solid fa-briefcase me-2 text-info"></i> Derecho Laboral</h5>
+                <p class="card-text">Despidos, reclamaciones de salarios, negociación colectiva y defensa empresarial.</p>
+              </div>
+            </div>
+          </div>
+          <div class="col-sm-6 col-md-4">
+            <div class="card p-3 h-100 bg-dark text-white border-info">
+              <div class="card-body">
+                <h5 class="card-title"><i class="fa-solid fa-house-crack me-2 text-info"></i> Derecho Familiar</h5>
+                <p class="card-text">Divorcios, custodias, pensiones alimenticias y mediación familiar.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <hr class="border-info">
+
+    <!-- Quiénes somos -->
+    <section id="quienes" class="py-5 bg-dark text-white">
+      <div class="container">
+        <h2 class="text-info">Quiénes somos</h2>
+        <p>Somos un despacho con más de 15 años de experiencia. Trabajamos para proteger los derechos de individuos y empresas con profesionalismo y ética.</p>
+        <ul>
+          <li>Atención personalizada</li>
+          <li>Confidencialidad total</li>
+          <li>Estrategias orientadas a resultados</li>
+        </ul>
+      </div>
+    </section>
+
+    <hr>
+
+    <!-- Equipo (Flip Cards) -->
+    <section id="equipo" class="py-5 team">
+      <div class="container">
+      <h2>Nuestro equipo</h2>
+      <p class="text-muted">Un equipo multidisciplinario a su servicio.</p>
+      <div class="row g-4 mt-3 justify-content-center">
+        <!-- Card 1: Derecho Civil -->
+        <div class="col-md-4 d-flex justify-content-center">
+        <div class="flip-card">
+          <div class="flip-card-inner">
+          <div class="flip-card-front d-flex flex-column align-items-center justify-content-center">
+            <i class="fa-solid fa-scale-balanced fa-3x text-info mb-2"></i>
+            <span class="fw-bold">Derecho Civil</span>
+          </div>
+          <div class="flip-card-back d-flex flex-column align-items-center justify-content-center">
+            <img src="/img/lawyerlatino.jpg" alt="Abogado 1" class="avatar mb-2">
+            <h5 class="mb-0">Mario Yabra</h5>
+          </div>
+          </div>
+        </div>
+        </div>
+        <!-- Card 2: Derecho Laboral -->
+        <div class="col-md-4 d-flex justify-content-center">
+        <div class="flip-card">
+          <div class="flip-card-inner">
+          <div class="flip-card-front d-flex flex-column align-items-center justify-content-center">
+            <i class="fa-solid fa-briefcase fa-3x text-info mb-2"></i>
+            <span class="fw-bold">Derecho Laboral</span>
+          </div>
+          <div class="flip-card-back d-flex flex-column align-items-center justify-content-center">
+            <img src="/img/lawyerjudio.jpg" alt="Abogado 2" class="avatar mb-2">
+            <h5 class="mb-0">José González</h5>
+          </div>
+          </div>
+        </div>
+        </div>
+        <!-- Card 3: Derecho Familiar -->
+        <div class="col-md-4 d-flex justify-content-center">
+        <div class="flip-card">
+          <div class="flip-card-inner">
+          <div class="flip-card-front d-flex flex-column align-items-center justify-content-center">
+            <i class="fa-solid fa-house-crack fa-3x text-info mb-2"></i>
+            <span class="fw-bold">Derecho Familiar</span>
+          </div>
+          <div class="flip-card-back d-flex flex-column align-items-center justify-content-center">
+            <img src="/img/lawyerocidental2.jpg" alt="Abogado 3" class="avatar mb-2">
+            <h5 class="mb-0">María Ramírez</h5>
+          </div>
+          </div>
+        </div>
+        </div>
+      </div>
+      </div>
+    </section>
+    <style>
+      .flip-card {
+      background: transparent;
+      width: 100%;
+      max-width: 260px;
+      height: 320px;
+      perspective: 1000px;
+      }
+      .flip-card-inner {
+      position: relative;
+      width: 100%;
+      height: 100%;
+      transition: transform 0.6s cubic-bezier(.4,2,.6,1);
+      transform-style: preserve-3d;
+      }
+      .flip-card:hover .flip-card-inner,
+      .flip-card:focus-within .flip-card-inner {
+      transform: rotateY(180deg);
+      }
+      .flip-card-front, .flip-card-back {
+      position: absolute;
+      width: 100%;
+      height: 100%;
+      backface-visibility: hidden;
+      border-radius: 1rem;
+      box-shadow: 0 4px 16px rgba(0,0,0,0.15);
+      background: #181a1b;
+      color: #fff;
+      padding: 2rem 1rem 1rem 1rem;
+      }
+      .flip-card-front {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      border: 2px solid #0dcaf0;
+      }
+      .flip-card-back {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      transform: rotateY(180deg);
+      border: 2px solid #0dcaf0;
+      }
+      .flip-card .avatar {
+      width: 90px;
+      height: 90px;
+      object-fit: cover;
+      border-radius: 50%;
+      border: 3px solid #0dcaf0;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.12);
+      }
+      @media (max-width:576px){
+        .flip-card { max-width: 220px; height: 300px; }
+        .flip-card .avatar { width:72px; height:72px; }
+      }
+    </style>
+
+    <!-- Testimonios -->
+    <section id="testimonios" class="testimonials">
+      <div class="container">
+        <h2>Testimonios</h2>
+        <div class="row mt-3">
+          <div class="col-md-6">
+            <blockquote class="blockquote">
+              <p class="mb-0">"Me ayudaron a resolver mi caso con profesionalismo. Muy agradecido."</p>
+              <footer class="blockquote-footer">Carlos R.</footer>
+            </blockquote>
+          </div>
+          <div class="col-md-6">
+            <blockquote class="blockquote">
+              <p class="mb-0">"Excelente atención y resultados. Recomiendo el bufete."</p>
+              <footer class="blockquote-footer">Lucía P.</footer>
+            </blockquote>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="py-5 faq">
+      <div class="container">
+        <h2>Preguntas frecuentes</h2>
+        <div class="accordion mt-3" id="faqAccordion">
+          <div class="accordion-item">
+            <h2 class="accordion-header" id="faq1">
+              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapse1">¿Cómo solicito una consulta?</button>
+            </h2>
+            <div id="collapse1" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+              <div class="accordion-body">Puede usar el formulario de contacto o llamar al número publicado en nuestra ficha.</div>
+            </div>
+          </div>
+          <div class="accordion-item">
+            <h2 class="accordion-header" id="faq2">
+              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapse2">¿Ofrecen consultas virtuales?</button>
+            </h2>
+            <div id="collapse2" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+              <div class="accordion-body">Sí, brindamos consultas por videollamada según la disponibilidad del equipo.</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <hr>
+
+    <!-- Contacto -->
+    <section id="contacto" class="py-5">
+      <div class="container">
+        <h2>Contáctanos</h2>
+        <p>Completa el formulario y nos pondremos en contacto.</p>
+
+        <div id="formAlertPlaceholder"></div>
+
+        <div class="row">
+          <div class="col-lg-6">
+            <form id="contactForm" novalidate class="mt-3">
+              <div class="mb-3">
+                <label for="nombre" class="form-label">Nombre completo</label>
+                <input type="text" class="form-control" id="nombre" required>
+                <div class="invalid-feedback">Ingresa tu nombre.</div>
+              </div>
+
+              <div class="mb-3">
+                <label for="email" class="form-label">Correo electrónico</label>
+                <input type="email" class="form-control" id="email" required>
+                <div class="invalid-feedback">Ingresa un correo válido.</div>
+              </div>
+
+              <div class="mb-3">
+                <label for="asunto" class="form-label">Asunto</label>
+                <input type="text" class="form-control" id="asunto" required>
+                <div class="invalid-feedback">Describe el asunto.</div>
+              </div>
+
+              <div class="mb-3">
+                <label for="mensaje" class="form-label">Mensaje</label>
+                <textarea class="form-control" id="mensaje" rows="4" required></textarea>
+                <div class="invalid-feedback">Escribe tu mensaje.</div>
+              </div>
+
+              <button type="submit" class="btn btn-primary">Enviar</button>
+            </form>
+          </div>
+
+          <div class="col-lg-6 mt-4 mt-lg-0">
+            <h5>Visítanos</h5>
+            <p class="text-muted mb-2">Calle Ejemplo 123, Ciudad — Lunes a Viernes 9:00-18:00</p>
+            <!-- Map (placeholder) -->
+            <div class="ratio ratio-16x9">
+              <iframe src="https://www.google.com/maps?q=monument&output=embed" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="bg-dark text-white py-4">
+    <div class="container d-flex flex-column flex-md-row justify-content-between align-items-center">
+      <div>&copy; <span id="year"></span> Bufete Gómez & Asociados</div>
+      <div class="footer-social">
+        <a href="#" class="text-white mx-2" aria-label="facebook"><i class="fab fa-facebook fa-lg"></i></a>
+        <a href="#" class="text-white mx-2" aria-label="twitter"><i class="fab fa-twitter fa-lg"></i></a>
+        <a href="#" class="text-white mx-2" aria-label="linkedin"><i class="fab fa-linkedin fa-lg"></i></a>
+        <a href="#" class="text-white mx-2" aria-label="instagram"><i class="fab fa-instagram fa-lg"></i></a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Bootstrap JS bundle -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+  <!-- Scripts propios -->
+  <script src="js/scripts.js"></script>
+</body>
+</html>
